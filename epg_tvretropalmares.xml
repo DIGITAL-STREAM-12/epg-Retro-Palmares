@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="EPG-TVRetroPalmares" source-info-url="https://tvretropalmares.com/programacion">
+  <channel id="TVRetroPalmares.cr">
+    <display-name lang="es">TV Retro Palmares</display-name>
+  </channel>
+  <programme start="20261231000000 -0600" stop="20261231030000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Madrugada Retro</title>
+    <desc lang="es">Clásicos, series y cine retro continuo.</desc>
+  </programme>
+  <programme start="20261231030000 -0600" stop="20261231060000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Cine de Trasnoche</title>
+    <desc lang="es">Películas clásicas seleccionadas.</desc>
+  </programme>
+  <programme start="20261231060000 -0600" stop="20261231090000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Mañanas Clásicas</title>
+    <desc lang="es">Series y programas del recuerdo.</desc>
+  </programme>
+  <programme start="20261231090000 -0600" stop="20261231120000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Matinal Retro Palmares</title>
+    <desc lang="es">Entretenimiento y series clásicas.</desc>
+  </programme>
+  <programme start="20261231120000 -0600" stop="20261231150000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Tarde de Series</title>
+    <desc lang="es">Los mejores episodios de todos los tiempos.</desc>
+  </programme>
+  <programme start="20261231150000 -0600" stop="20261231180000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Vespertina Retro</title>
+    <desc lang="es">Aventura, comedia y clásicos familiares.</desc>
+  </programme>
+  <programme start="20261231180000 -0600" stop="20261231210000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Estelar Retro</title>
+    <desc lang="es">Cine y series destacadas de la noche.</desc>
+  </programme>
+  <programme start="20261231210000 -0600" stop="20270101000000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Noche de Película</title>
+    <desc lang="es">Función estelar en TV Retro Palmares.</desc>
+  </programme>
+  <programme start="20270101000000 -0600" stop="20270101030000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Madrugada Retro</title>
+    <desc lang="es">Clásicos, series y cine retro continuo.</desc>
+  </programme>
+  <programme start="20270101030000 -0600" stop="20270101060000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Cine de Trasnoche</title>
+    <desc lang="es">Películas clásicas seleccionadas.</desc>
+  </programme>
+  <programme start="20270101060000 -0600" stop="20270101090000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Mañanas Clásicas</title>
+    <desc lang="es">Series y programas del recuerdo.</desc>
+  </programme>
+  <programme start="20270101090000 -0600" stop="20270101120000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Matinal Retro Palmares</title>
+    <desc lang="es">Entretenimiento y series clásicas.</desc>
+  </programme>
+  <programme start="20270101120000 -0600" stop="20270101150000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Tarde de Series</title>
+    <desc lang="es">Los mejores episodios de todos los tiempos.</desc>
+  </programme>
+  <programme start="20270101150000 -0600" stop="20270101180000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Vespertina Retro</title>
+    <desc lang="es">Aventura, comedia y clásicos familiares.</desc>
+  </programme>
+  <programme start="20270101180000 -0600" stop="20270101210000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Estelar Retro</title>
+    <desc lang="es">Cine y series destacadas de la noche.</desc>
+  </programme>
+  <programme start="20270101210000 -0600" stop="20270102000000 -0600" channel="TVRetroPalmares.cr">
+    <title lang="es">Noche de Película</title>
+    <desc lang="es">Función estelar en TV Retro Palmares.</desc>
+  </programme>
+</tv>
